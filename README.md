@@ -5,9 +5,7 @@ This GitHub repository contains supplementary material for the paper "Relating M
 The repository consists of ten Jupyter notebooks:
 
 "Commands" contains a collection of functions culminating in permissible_algo(a, b). Given two polynomials $a$ and $b$, this function determines whether
-$
-P = a(x)(y^2+1)+b(x)y
-$
+$P = a(x)(y^2+1)+b(x)y$
 is permissible. This notebook is a prerequisite for running each of the other notebooks in the repository.
 
 "CheckPermissible" provides an independent test function that determines whether a given polynomial is permissible and, if it is not, identifies the specific conditions that fail.
